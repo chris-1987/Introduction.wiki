@@ -1,5 +1,5 @@
 #Article
-1   Y. Wu and G. Nong, A Scalable Routing Architecture for Prefix Tries, 17th IEEE ICON 2011, Singapore.  
+[1]   Y. Wu and G. Nong, A Scalable Routing Architecture for Prefix Tries, 17th IEEE ICON 2011, Singapore.  
 2   Y. Wu and G. Nong, A Pipelined IP Lookup Architecture with Random Duplicate Allocation, 21th IEEE ICCCN 2012, Munich.  
 3   Y. Wu and G. Nong, A Scalable Pipeline Architecture for IPv4/IPv6 Route Lookup, Proceedings of 18th IEEE ICON, Dec.   2012, Singapore.  
 4   S. Q. Hu, Y. Wu and G. Nong, A Load-Balanced Pipeline Architecture for IP Route Lookup, Proceedings of IEEE ComCompAp, Apr. 2013, Hong Kong.  
