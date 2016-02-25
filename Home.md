@@ -1,5 +1,5 @@
 #Paper (论文）
-1.	**Y. Wu**, G. Nong, W. H. Chan, Engineering DSAIS for Better Design and Performance. (draf*t)
+1.	**Y. Wu**, G. Nong, W. H. Chan, Engineering DSAIS for Better Design and Performance. (draft)
 2.	**Y. Wu**, G. Nong and M. Hamdi, A Pipeline IP Lookup Architecture with Bipartite Matching Scheduling, Elsevier Journal of Computer Communications. (to be submitted)
 3.	**Y. Wu**, G. Nong and M. Hamdi, Scalable Pipelined IP Lookup with Prefix Tries, Elsevier  Journal of Computer Networks. (to be submitted)
 4.	**Y. Wu**, G. Nong, W. H. Chan and W. J. Liu, Scalable K-order LCP-Array Construction for Massive Data, IEEE Transactions on Parallel and Distributed Systems. (under review)
