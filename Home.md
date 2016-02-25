@@ -1,7 +1,7 @@
 #Paper (论文）
-[1]	Y. Wu, G. Nong, W. H. Chan, Engineering DSAIS for Better Design and Performance. (draft)
-[2]	Y. Wu, G. Nong and M. Hamdi, A Pipeline IP Lookup Architecture with Bipartite Matching Scheduling, Elsevier Journal of Computer Communications. (to be submitted)
-[3]	Y. Wu, G. Nong and M. Hamdi, Scalable Pipelined IP Lookup with Prefix Tries, Elsevier  Journal of Computer Networks. (to be submitted)
++[1]	Y. Wu, G. Nong, W. H. Chan, Engineering DSAIS for Better Design and Performance. (draft)
++[2]	Y. Wu, G. Nong and M. Hamdi, A Pipeline IP Lookup Architecture with Bipartite Matching Scheduling, Elsevier Journal of Computer Communications. (to be submitted)
++[3]	Y. Wu, G. Nong and M. Hamdi, Scalable Pipelined IP Lookup with Prefix Tries, Elsevier  Journal of Computer Networks. (to be submitted)
 [4]	Y. Wu, G. Nong, W. H. Chan and W. J. Liu, Scalable K-order LCP-Array Construction for Massive Data, IEEE Transactions on Parallel and Distributed Systems. (under review)
 [5]	W. J. Liu, G. Nong, W. H. Chan and Y. Wu, Induced Sorting Suffixes in External Memory with Better Design and Less Space, Proceedings of 22nd International Symposium on String Processing and Information Retrieval, September. 2015, London.
 [6]	G. Nong, W. H. Chan, S. Q. Hu and Y. Wu, Induced Sorting Suffixes in External Memory, ACM Transactions on Information Systems, Vol. 33, No. 3, Mar. 2015.
