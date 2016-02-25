@@ -1,14 +1,14 @@
-* Paper (论文）
-*[1]	Y. Wu, G. Nong, W. H. Chan, Engineering DSAIS for Better Design and Performance. (draft)
-*[2]	Y. Wu, G. Nong and M. Hamdi, A Pipeline IP Lookup Architecture with Bipartite Matching Scheduling, Elsevier Journal of Computer Communications. (to be submitted)
-+[3]	Y. Wu, G. Nong and M. Hamdi, Scalable Pipelined IP Lookup with Prefix Tries, Elsevier  Journal of Computer Networks. (to be submitted)
-[4]	Y. Wu, G. Nong, W. H. Chan and W. J. Liu, Scalable K-order LCP-Array Construction for Massive Data, IEEE Transactions on Parallel and Distributed Systems. (under review)
-[5]	W. J. Liu, G. Nong, W. H. Chan and Y. Wu, Induced Sorting Suffixes in External Memory with Better Design and Less Space, Proceedings of 22nd International Symposium on String Processing and Information Retrieval, September. 2015, London.
-[6]	G. Nong, W. H. Chan, S. Q. Hu and Y. Wu, Induced Sorting Suffixes in External Memory, ACM Transactions on Information Systems, Vol. 33, No. 3, Mar. 2015.
-[7]	S. Q. Hu, Y. Wu and G. Nong, A Load-Balanced Pipeline Architecture for IP Route Lookup, Proceedings of IEEE ComCompAp, Apr. 2013, Hong Kong.
-[8]	Y. Wu and G. Nong, A Pipelined IP Lookup Architecture with Random Duplicate Allocation, 21th IEEE ICCCN 2012, Munich.
-[9]	Y. Wu and G. Nong, A Scalable Pipeline Architecture for IPv4/IPv6 Route Lookup, Proceedings of 18th IEEE ICON, Dec. 2012, Singapore.
-[10]	Y. Wu and G. Nong, A Scalable Routing Architecture for Prefix Tries, 17th IEEE ICON 2011, Singapore.
+#Paper (论文）
+1.	Y. Wu, G. Nong, W. H. Chan, Engineering DSAIS for Better Design and Performance. (draf*t)
+2.	Y. Wu, G. Nong and M. Hamdi, A Pipeline IP Lookup Architecture with Bipartite Matching Scheduling, Elsevier Journal of Computer Communications. (to be submitted)
+1. +[3]	Y. Wu, G. Nong and M. Hamdi, Scalable Pipelined IP Lookup with Prefix Tries, Elsevier  Journal of Computer Networks. (to be submitted)
+1. [4]	Y. Wu, G. Nong, W. H. Chan and W. J. Liu, Scalable K-order LCP-Array Construction for Massive Data, IEEE Transactions on Parallel and Distributed Systems. (under review)
+1. [5]	W. J. Liu, G. Nong, W. H. Chan and Y. Wu, Induced Sorting Suffixes in External Memory with Better Design and Less Space, Proceedings of 22nd International Symposium on String Processing and Information Retrieval, September. 2015, London.
+1. [6]	G. Nong, W. H. Chan, S. Q. Hu and Y. Wu, Induced Sorting Suffixes in External Memory, ACM Transactions on Information Systems, Vol. 33, No. 3, Mar. 2015.
+1. [7]	S. Q. Hu, Y. Wu and G. Nong, A Load-Balanced Pipeline Architecture for IP Route Lookup, Proceedings of IEEE ComCompAp, Apr. 2013, Hong Kong.
+1. [8]	Y. Wu and G. Nong, A Pipelined IP Lookup Architecture with Random Duplicate Allocation, 21th IEEE ICCCN 2012, Munich.
+1. [9]	Y. Wu and G. Nong, A Scalable Pipeline Architecture for IPv4/IPv6 Route Lookup, Proceedings of 18th IEEE ICON, Dec. 2012, Singapore.
+1. [10]	Y. Wu and G. Nong, A Scalable Routing Architecture for Prefix Tries, 17th IEEE ICON 2011, Singapore.
  
 #Patent （专利）
 [1]	一种多终端监测Wi-Fi标签的方法，冷国春、吴裔，农革。（在审）
