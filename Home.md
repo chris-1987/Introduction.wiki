@@ -1,14 +1,13 @@
 #论文
-1.	**Y. Wu**, G. Nong, B. Lao, W. H. Chan, Efficient Suffix Array Construction on Distributed Systems. (draft)
-2.	**Y. Wu**, G. Nong, W. H. Chan, Building and In-Place checking Suffix Array using Induced Sorting Method. (draft)
-3.	**Y. Wu**, G. Nong, L. B. Han, W. H. Chan, Checking Big Suffix and LCP Arrays using External Memory, IEEE Transactions on Computers. (major revision, submitted)
-4.	**Y. Wu**, G. Nong and M. Hamdi, Scalable Pipelined IP Lookup with Prefix Tries, Elsevier  Journal of Computer Networks. (accepted, to appear)
-5.	W. J. Liu, G. Nong, W. H. Chan and **Y. Wu**, Induced Sorting Suffixes in External Memory with Better Design and Less Space, Proceedings of 22nd International Symposium on String Processing and Information Retrieval, September. 2015, London.
-6.	G. Nong, W. H. Chan, S. Q. Hu and **Y. Wu**, Induced Sorting Suffixes in External Memory, ACM Transactions on Information Systems, Vol. 33, No. 3, Mar. 2015.
-7.	S. Q. Hu, **Y. Wu** and G. Nong, A Load-Balanced Pipeline Architecture for IP Route Lookup, Proceedings of IEEE ComCompAp, Apr. 2013, Hong Kong.
-8.	**Y. Wu** and G. Nong, A Pipelined IP Lookup Architecture with Random Duplicate Allocation, 21th IEEE ICCCN 2012, Munich.
-9.	**Y. Wu** and G. Nong, A Scalable Pipeline Architecture for IPv4/IPv6 Route Lookup, Proceedings of 18th IEEE ICON, Dec. 2012, Singapore.
-10.	**Y. Wu** and G. Nong, A Scalable Routing Architecture for Prefix Tries, 17th IEEE ICON 2011, Singapore.
+1.	**Y. Wu**, G. Nong, W. H. Chan, Building and In-Place checking Suffix Array using Induced Sorting Method. (draft)
+2.	**Y. Wu**, G. Nong, L. B. Han, W. H. Chan, Checking Big Suffix and LCP Arrays using External Memory, IEEE Transactions on Computers. (major revision, submitted)
+3.	**Y. Wu**, G. Nong and M. Hamdi, Scalable Pipelined IP Lookup with Prefix Tries, Elsevier  Journal of Computer Networks. (accepted, to appear)
+4.	W. J. Liu, G. Nong, W. H. Chan and **Y. Wu**, Induced Sorting Suffixes in External Memory with Better Design and Less Space, Proceedings of 22nd International Symposium on String Processing and Information Retrieval, September. 2015, London.
+5.	G. Nong, W. H. Chan, S. Q. Hu and **Y. Wu**, Induced Sorting Suffixes in External Memory, ACM Transactions on Information Systems, Vol. 33, No. 3, Mar. 2015.
+6.	S. Q. Hu, **Y. Wu** and G. Nong, A Load-Balanced Pipeline Architecture for IP Route Lookup, Proceedings of IEEE ComCompAp, Apr. 2013, Hong Kong.
+7.	**Y. Wu** and G. Nong, A Pipelined IP Lookup Architecture with Random Duplicate Allocation, 21th IEEE ICCCN 2012, Munich.
+8.	**Y. Wu** and G. Nong, A Scalable Pipeline Architecture for IPv4/IPv6 Route Lookup, Proceedings of 18th IEEE ICON, Dec. 2012, Singapore.
+9.	**Y. Wu** and G. Nong, A Scalable Routing Architecture for Prefix Tries, 17th IEEE ICON 2011, Singapore.
  
 #专利
 1.	远程摄像画面实时分享方法及其系统，秦崇文,林灿凯,农革,**吴裔**，CN105610843A。
