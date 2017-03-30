@@ -33,7 +33,7 @@
 2.	EMSADS外存后缀数组构建软件，关晓锋、**吴裔**、农革，登记号2015SR014167，版本号V1.0。
 
 
-#项目资料和代码归档：
+#个人项目资料和代码归档：
 1. 	随机分布路由体系结构算法设计及仿真实现。（https://github.com/chris-1987/lookup）
 2.	后缀和最长公共前缀数组检测算法的设计及实现，采用Karp-Rabin。（https://github.com/chris-1987/validation）
 3.	后缀数组构造和在线检测外存算法的设计及实现，采用Induced Sorting。（https://github.com/chris-1987/IndexConstruction）
