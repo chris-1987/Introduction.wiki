@@ -1,4 +1,4 @@
-#Paper (论文）
+#论文
 1.	**Y. Wu**, G. Nong, B. Lao, W. H. Chan, Efficient Suffix Array Construction on Distributed Systems. (draft)
 2.	**Y. Wu**, G. Nong, W. H. Chan, Building and In-Place checking Suffix Array using Induced Sorting Method. (draft)
 3.	**Y. Wu**, G. Nong, L. B. Han, W. H. Chan, Checking Big Suffix and LCP Arrays using External Memory, IEEE Transactions on Computers. (major revision, submitted)
@@ -10,7 +10,7 @@
 9.	**Y. Wu** and G. Nong, A Scalable Pipeline Architecture for IPv4/IPv6 Route Lookup, Proceedings of 18th IEEE ICON, Dec. 2012, Singapore.
 10.	**Y. Wu** and G. Nong, A Scalable Routing Architecture for Prefix Tries, 17th IEEE ICON 2011, Singapore.
  
-#Patent （专利）
+#专利
 1.	一种多终端监测Wi-Fi标签的方法，冷国春、**吴裔**，农革。（在审）
 2.	一种使用Wi-Fi标签监测目标对象的方法，刘中志、**吴裔**，农革。（在审）
 3.	一种WiFi热点SSID信息的分类显示方法及系统，黎利军、郭蒙蒙、农革，**吴裔**。（在审）
@@ -28,6 +28,6 @@
 15.	基于随机副本分配的多存储器流水路由体系结构，**吴裔**，农革，CN102739550A，授权。
 16.	多存储器流水路由体系结构，**吴裔**，农革，CN102739551A，授权。
 
-#Software Copyright （软件著作权）
-1.	DSAIS-PQ外存后缀数组构建软件，**吴裔**，农革。（待提交）
+#软件著作权
+1.	DSAIS-PQ外存后缀数组构建软件，**吴裔**，农革。
 2.	EMSADS外存后缀数组构建软件，关晓锋、**吴裔**、农革，登记号2015SR014167，版本号V1.0。
