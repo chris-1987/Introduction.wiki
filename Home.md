@@ -34,8 +34,8 @@
 
 
 #个人项目资料和代码归档：
-1. 	随机分布路由体系结构算法设计及仿真实现。（https://github.com/chris-1987/lookup）
-2.	后缀和最长公共前缀数组检测算法的设计及实现，采用Karp-Rabin。（https://github.com/chris-1987/validation）
-3.	后缀数组构造和在线检测外存算法的设计及实现，采用Induced Sorting。（https://github.com/chris-1987/IndexConstruction）
+1. 	随机分布路由体系结构算法设计及仿真实现。（https://github.com/chris-1987/lookup ）
+2.	后缀和最长公共前缀数组检测算法的设计及实现，采用Karp-Rabin。（https://github.com/chris-1987/validation ）
+3.	后缀数组构造和在线检测外存算法的设计及实现，采用Induced Sorting。（https://github.com/chris-1987/IndexConstruction ）
 4.	分布式后缀数组构造算法的设计及实现，采用Induced Sorting。（未上传）
-5.	日文在线检索系统。（语料库：https://github.com/chris-1987/translation）
+5.	日文在线检索系统。（语料库：https://github.com/chris-1987/translation ）
