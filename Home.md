@@ -31,3 +31,11 @@
 #软件著作权
 1.	DSAIS-PQ外存后缀数组构建软件，**吴裔**，农革。
 2.	EMSADS外存后缀数组构建软件，关晓锋、**吴裔**、农革，登记号2015SR014167，版本号V1.0。
+
+
+#项目资料和代码归档：
+1. 	随机分布路由体系结构算法设计及仿真实现。（https://github.com/chris-1987/lookup）
+2.	后缀和最长公共前缀数组检测算法的设计及实现，采用Karp-Rabin。（https://github.com/chris-1987/validation）
+3.	后缀数组构造和在线检测外存算法的设计及实现，采用Induced Sorting。（https://github.com/chris-1987/IndexConstruction）
+4.	分布式后缀数组构造算法的设计及实现，采用Induced Sorting。（未上传）
+5.	日文在线检索系统。（语料库：https://github.com/chris-1987/translation）
