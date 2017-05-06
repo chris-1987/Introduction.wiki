@@ -1,7 +1,7 @@
 #论文
 1.	**Y. Wu**, G. Nong, W. H. Chan, Building and In-Place checking Suffix Array using Induced Sorting Method. (draft)
-2.	**Y. Wu**, G. Nong, L. B. Han, W. H. Chan, Checking Big Suffix and LCP Arrays using External Memory, IEEE Transactions on Computers. (major revision, submitted)
-3.	**Y. Wu**, G. Nong and M. Hamdi, Scalable Pipelined IP Lookup with Prefix Tries, Elsevier  Journal of Computer Networks. (accepted, to appear)
+2.	**Y. Wu**, G. Nong, L. B. Han, W. H. Chan, Checking Big Suffix and LCP Arrays using External Memory, IEEE Transactions on Computers. (accepted, to appear)
+3.	**Y. Wu**, G. Nong and M. Hamdi, Scalable Pipelined IP Lookup with Prefix Tries, Elsevier  Journal of Computer Networks, volume 120, 19 June 2017, Pages 1–11.
 4.	W. J. Liu, G. Nong, W. H. Chan and **Y. Wu**, Induced Sorting Suffixes in External Memory with Better Design and Less Space, Proceedings of 22nd International Symposium on String Processing and Information Retrieval, September. 2015, London.
 5.	G. Nong, W. H. Chan, S. Q. Hu and **Y. Wu**, Induced Sorting Suffixes in External Memory, ACM Transactions on Information Systems, Vol. 33, No. 3, Mar. 2015.
 6.	S. Q. Hu, **Y. Wu** and G. Nong, A Load-Balanced Pipeline Architecture for IP Route Lookup, Proceedings of IEEE ComCompAp, Apr. 2013, Hong Kong.
