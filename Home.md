@@ -1,3 +1,5 @@
+#此页自2017/07/20起暂停更新
+
 #论文
 1.	**Y. Wu**, G. Nong, W. H. Chan, Building and In-Place checking Suffix Array using Induced Sorting Method. (draft)
 2.	**Y. Wu**, L. B. Han, W. H. Chan, G. Nong, Scalable K-Order LCP Array Construction for Massive Data, PAAP'08, Jun 2017, Hainan. (accepted, to appear)
