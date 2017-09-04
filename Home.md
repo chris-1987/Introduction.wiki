@@ -3,7 +3,7 @@
 2.	**Y. Wu**, G. Nong, W. H. Chan, B. Lao, Building and Checking Suffix Array by Induced Sorting Method, ACM Transactions on Information Systems, 2017. (CCF A类期刊，under review, major revision)
 2.	**Y. Wu**, L. B. Han, W. H. Chan, G. Nong, Scalable K-Order LCP Array Construction for Massive Data, 8th IEEE PAAP, 2017. (accepted, to appear)
 3.	**Y. Wu**, G. Nong, W. H. Chan, L. B. Han, Checking Big Suffix and LCP Arrays using External Memory, IEEE Transactions on Computers, 2017. (CCF A类期刊)
-4.	**Y. Wu**, G. Nong and M. Hamdi, Scalable Pipelined IP Lookup with Prefix Tries, Elsevier  Journal of Computer Networks, volume 120, 2017. (CCF B类期刊)
+4.	**Y. Wu**, G. Nong and M. Hamdi, Scalable Pipelined IP Lookup with Prefix Tries, Elsevier  Journal of Computer Networks, 2017. (CCF B类期刊)
 5.	W. J. Liu, G. Nong, W. H. Chan and **Y. Wu**, Improving a Lightweight LZ77 Computation Algorithm for Running Faster, Software: Practice and Experience, 2016. (CCF B类期刊）
 6.	W. J. Liu, G. Nong, W. H. Chan and **Y. Wu**, Induced Sorting Suffixes in External Memory with Better Design and Less Space, Proceedings of 22nd International Symposium on String Processing and Information Retrieval, 2015.
 7.	G. Nong, W. H. Chan, S. Q. Hu and **Y. Wu**, Induced Sorting Suffixes in External Memory, ACM Transactions on Information Systems, 2015. （CCF A类期刊）
