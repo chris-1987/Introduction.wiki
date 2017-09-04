@@ -1,5 +1,3 @@
-#此页自2017/07/20起暂停更新
-
 #论文
 1.	**Y. Wu**, G. Nong, W. H. Chan, L. B. Han, Disk-based Suffix Array Construction within 1n work space. (to be submitted, this work achieves optimal peak disk use for SA construction) 
 2.	**Y. Wu**, G. Nong, W. H. Chan, B. Lao, Building and Checking Suffix Array by Induced Sorting Method, ACM Transactions on Information Systems, 2017. (CCF A类期刊，under review, major revision)
