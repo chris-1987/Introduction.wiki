@@ -5,12 +5,12 @@
 3.	**Y. Wu**, G. Nong, W. H. Chan, L. B. Han, Checking Big Suffix and LCP Arrays using External Memory, IEEE Transactions on Computers, 2017. (CCF A类期刊)
 4.	**Y. Wu**, G. Nong and M. Hamdi, Scalable Pipelined IP Lookup with Prefix Tries, Elsevier  Journal of Computer Networks, volume 120, 2017. (CCF B类期刊)
 5.	W. J. Liu, G. Nong, W. H. Chan and **Y. Wu**, Improving a Lightweight LZ77 Computation Algorithm for Running Faster, Software: Practice and Experience, 2016.
-6.	W. J. Liu, G. Nong, W. H. Chan and **Y. Wu**, Induced Sorting Suffixes in External Memory with Better Design and Less Space, Proceedings of 22nd International Symposium on String Processing and Information Retrieval, September. 2015, London.
-7.	G. Nong, W. H. Chan, S. Q. Hu and **Y. Wu**, Induced Sorting Suffixes in External Memory, ACM Transactions on Information Systems, Vol. 33, No. 3, Mar. 2015.
-8.	S. Q. Hu, **Y. Wu** and G. Nong, A Load-Balanced Pipeline Architecture for IP Route Lookup, Proceedings of IEEE ComCompAp, Apr. 2013, Hong Kong.
-9.	**Y. Wu** and G. Nong, A Pipelined IP Lookup Architecture with Random Duplicate Allocation, 21th IEEE ICCCN 2012, Munich.
-10.	**Y. Wu** and G. Nong, A Scalable Pipeline Architecture for IPv4/IPv6 Route Lookup, Proceedings of 18th IEEE ICON, Dec. 2012, Singapore.
-11.	**Y. Wu** and G. Nong, A Scalable Routing Architecture for Prefix Tries, 17th IEEE ICON 2011, Singapore.
+6.	W. J. Liu, G. Nong, W. H. Chan and **Y. Wu**, Induced Sorting Suffixes in External Memory with Better Design and Less Space, Proceedings of 22nd International Symposium on String Processing and Information Retrieval, 2015.
+7.	G. Nong, W. H. Chan, S. Q. Hu and **Y. Wu**, Induced Sorting Suffixes in External Memory, ACM Transactions on Information Systems, 2015.
+8.	S. Q. Hu, **Y. Wu** and G. Nong, A Load-Balanced Pipeline Architecture for IP Route Lookup, IEEE ComCompAp, 2013, Hong Kong.
+9.	**Y. Wu** and G. Nong, A Pipelined IP Lookup Architecture with Random Duplicate Allocation, 21th IEEE ICCCN 2012.
+10.	**Y. Wu** and G. Nong, A Scalable Pipeline Architecture for IPv4/IPv6 Route Lookup, 18th IEEE ICON, 2012.
+11.	**Y. Wu** and G. Nong, A Scalable Routing Architecture for Prefix Tries, 17th IEEE ICON 2011.
  
 #专利
 1.	一种后缀数组和最长公共前缀的正确性验证方法及系统，韩凌波、农革、吴裔，待公开。	
