@@ -1,10 +1,11 @@
 #此页自2017/07/20起暂停更新
 
 #论文
-1.	**Y. Wu**, G. Nong, W. H. Chan, Building and In-Place checking Suffix Array using Induced Sorting Method. (draft)
+1.	**Y. Wu**, G. Nong, W. H. Chan, L. B. Han, Disk-based Suffix Array Construction within 1n work space. (to be submitted, this work achieves optimal peak disk use for SA construction) 
+2.	**Y. Wu**, G. Nong, W. H. Chan, B. Lao, Building and Checking Suffix Array by Induced Sorting Method, ACM Transactions on Information Systems, 2017. (CCF A类期刊，under review, major revision)
 2.	**Y. Wu**, L. B. Han, W. H. Chan, G. Nong, Scalable K-Order LCP Array Construction for Massive Data, PAAP'08, Jun 2017, Hainan. (accepted, to appear)
-3.	**Y. Wu**, G. Nong, W. H. Chan, L. B. Han, Checking Big Suffix and LCP Arrays using External Memory, IEEE Transactions on Computers, 2017. (preprint, available online)
-4.	**Y. Wu**, G. Nong and M. Hamdi, Scalable Pipelined IP Lookup with Prefix Tries, Elsevier  Journal of Computer Networks, volume 120, 19 June 2017, Pages 1–11.
+3.	**Y. Wu**, G. Nong, W. H. Chan, L. B. Han, Checking Big Suffix and LCP Arrays using External Memory, IEEE Transactions on Computers, 2017. (CCF A类期刊)
+4.	**Y. Wu**, G. Nong and M. Hamdi, Scalable Pipelined IP Lookup with Prefix Tries, Elsevier  Journal of Computer Networks, volume 120, 2017. (CCF B类期刊)
 5.	W. J. Liu, G. Nong, W. H. Chan and **Y. Wu**, Improving a Lightweight LZ77 Computation Algorithm for Running Faster, Software: Practice and Experience, Vol. 46, No. 9, 2016.
 6.	W. J. Liu, G. Nong, W. H. Chan and **Y. Wu**, Induced Sorting Suffixes in External Memory with Better Design and Less Space, Proceedings of 22nd International Symposium on String Processing and Information Retrieval, September. 2015, London.
 7.	G. Nong, W. H. Chan, S. Q. Hu and **Y. Wu**, Induced Sorting Suffixes in External Memory, ACM Transactions on Information Systems, Vol. 33, No. 3, Mar. 2015.
@@ -14,7 +15,8 @@
 11.	**Y. Wu** and G. Nong, A Scalable Routing Architecture for Prefix Tries, 17th IEEE ICON 2011, Singapore.
  
 #专利
-1.	远程摄像画面实时分享方法及其系统，秦崇文,林灿凯,农革,**吴裔**，CN105610843A。
+1.	一种后缀数组和最长公共前缀的正确性验证方法及系统，韩凌波、农革、吴裔，待公开。	
+2.	远程摄像画面实时分享方法及其系统，秦崇文,林灿凯,农革,**吴裔**，CN105610843A。
 2.	一种产生LZ77的方法及装置，刘伟军,农革,**吴裔**，CN105553483A。
 3.	使用Wi-Fi热点广播和接收关键字并获取其信息的方法及系统，李子豪,劳斌,农革,**吴裔**，CN105472612A。
 4.	Wi-Fi热点SSID信息的分类显示方法及系统，黎利军,郭蒙蒙,农革,**吴裔**，CN105517101A。
