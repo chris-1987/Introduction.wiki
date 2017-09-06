@@ -1,16 +1,16 @@
 #论文
 1.	L. B. Han, **Y. Wu**, G. Nong, W. H. Chan, Disk-based Suffix Array Construction within 1n work space. (to be submitted, [[code](https://github.com/chris-1987/IndexConstruction/tree/master/dsais1n)], this work achieves optimal peak disk use for SA construction) 
-2.	**Y. Wu**, G. Nong, W. H. Chan, B. Lao, Building and Checking Suffix Array by Induced Sorting Method, ACM Transactions on Information Systems, 2017. (CCF A类期刊，under review, major revision,[[code](https://github.com/chris-1987/in-place-validation/tree/master/dsaism_plus_checker)])
-2.	**Y. Wu**, L. B. Han, W. H. Chan, G. Nong, Scalable K-Order LCP Array Construction for Massive Data, 8th IEEE PAAP, 2017. (accepted, to appear, [[code](https://github.com/chris-1987/LCP-array-construction/tree/master/src)])
+2.	**Y. Wu**, G. Nong, W. H. Chan, B. Lao, Building and Checking Suffix Array by Induced Sorting Method, ACM Transactions on Information Systems, 2017. (CCF A类期刊，under review, major revision,[[code](https://github.com/chris-1987/in-place-validation/tree/master/dsaism_plus_checker)][[paper](https://github.com/chris-1987/in-place-validation/blob/master/new-draft/draft.pdf)])
 3.	**Y. Wu**, G. Nong, W. H. Chan, L. B. Han, Checking Big Suffix and LCP Arrays using External Memory, IEEE Transactions on Computers, 2017. (CCF A类期刊, [[code](https://github.com/chris-1987/validation/tree/master/code)][[paper](http://xueshu.baidu.com/s?wd=paperuri%3A%281229a4fd20c43dfe69815d6b67058603%29&filter=sc_long_sign&tn=SE_xueshusource_2kduw22v&sc_vurl=http%3A%2F%2Fieeexplore.ieee.org%2Fdocument%2F7922513%2F&ie=utf-8&sc_us=32044666639721547)])
 4.	**Y. Wu**, G. Nong and M. Hamdi, Scalable Pipelined IP Lookup with Prefix Tries, Elsevier  Journal of Computer Networks, 2017. (CCF B类期刊, [[code](https://github.com/chris-1987/lookup/tree/master/code)][[paper](http://xueshu.baidu.com/s?wd=paperuri%3A%28daf089793b5031d9bcf27ddaca835dce%29&filter=sc_long_sign&tn=SE_xueshusource_2kduw22v&sc_vurl=http%3A%2F%2Fwww.sciencedirect.com%2Fscience%2Farticle%2Fpii%2FS1389128617301160&ie=utf-8&sc_us=2293954806152411805)])
-5.	W. J. Liu, G. Nong, W. H. Chan and **Y. Wu**, Improving a Lightweight LZ77 Computation Algorithm for Running Faster, Software: Practice and Experience, 2016. (CCF B类期刊）
-6.	W. J. Liu, G. Nong, W. H. Chan and **Y. Wu**, Induced Sorting Suffixes in External Memory with Better Design and Less Space, Proceedings of 22nd International Symposium on String Processing and Information Retrieval, 2015.
-7.	G. Nong, W. H. Chan, S. Q. Hu and **Y. Wu**, Induced Sorting Suffixes in External Memory, ACM Transactions on Information Systems, 2015. （CCF A类期刊）
-8.	S. Q. Hu, **Y. Wu** and G. Nong, A Load-Balanced Pipeline Architecture for IP Route Lookup, IEEE ComCompAp, 2013, Hong Kong.
-9.	**Y. Wu** and G. Nong, A Pipelined IP Lookup Architecture with Random Duplicate Allocation, 21th IEEE ICCCN 2012.
-10.	**Y. Wu** and G. Nong, A Scalable Pipeline Architecture for IPv4/IPv6 Route Lookup, 18th IEEE ICON, 2012.
-11.	**Y. Wu** and G. Nong, A Scalable Routing Architecture for Prefix Tries, 17th IEEE ICON 2011.
+5.	**Y. Wu**, L. B. Han, W. H. Chan, G. Nong, Scalable K-Order LCP Array Construction for Massive Data, 8th IEEE PAAP, 2017. (accepted, to appear, [[code](https://github.com/chris-1987/LCP-array-construction/tree/master/src)][[paper](https://github.com/chris-1987/LCP-array-construction/tree/master/paap/sub)])
+6.	W. J. Liu, G. Nong, W. H. Chan and **Y. Wu**, Improving a Lightweight LZ77 Computation Algorithm for Running Faster, Software: Practice and Experience, 2016. (CCF B类期刊）
+7.	W. J. Liu, G. Nong, W. H. Chan and **Y. Wu**, Induced Sorting Suffixes in External Memory with Better Design and Less Space, Proceedings of 22nd International Symposium on String Processing and Information Retrieval, 2015.
+8.	G. Nong, W. H. Chan, S. Q. Hu and **Y. Wu**, Induced Sorting Suffixes in External Memory, ACM Transactions on Information Systems, 2015. （CCF A类期刊）
+9.	S. Q. Hu, **Y. Wu** and G. Nong, A Load-Balanced Pipeline Architecture for IP Route Lookup, IEEE ComCompAp, 2013, Hong Kong.
+10.	**Y. Wu** and G. Nong, A Pipelined IP Lookup Architecture with Random Duplicate Allocation, 21th IEEE ICCCN 2012.
+11.	**Y. Wu** and G. Nong, A Scalable Pipeline Architecture for IPv4/IPv6 Route Lookup, 18th IEEE ICON, 2012.
+12.	**Y. Wu** and G. Nong, A Scalable Routing Architecture for Prefix Tries, 17th IEEE ICON 2011.
  
 #专利
 1.	一种后缀数组和最长公共前缀的正确性验证方法及系统，韩凌波、农革、吴裔，待公开。	
