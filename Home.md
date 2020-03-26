@@ -1,3 +1,14 @@
+#就职
+
+
+
+
+
+
+
+
+
+#在校
 #论文
 1.	L. B. Han, **Y. Wu**, G. Nong, W. H. Chan, Disk-based Suffix Array Construction within 1n work space. (to be submitted, [[code](https://github.com/chris-1987/IndexConstruction/tree/master/dsais1n)], this work achieves optimal peak disk use for SA construction, it takes at most 0.75n work space for constructing an SA encoded by 40-bit integers on disk) 
 2.	**Y. Wu**, G. Nong, W. H. Chan, B. Lao, Building and Checking Suffix Array by Induced Sorting Method, ACM Transactions on Information Systems, 2017. (under work, [[code](https://github.com/chris-1987/in-place-validation/tree/master/dsaism_plus_checker)][[paper](https://github.com/chris-1987/in-place-validation/blob/master/new-draft/draft.pdf)])
@@ -31,6 +42,7 @@
 16.	一种海量互联网内容离线浏览的方法及系统，**吴裔**、农革、张乔昆、梁志鹏，CN103631914A。
 17.	基于随机副本分配的多存储器流水路由体系结构，**吴裔**、农革，CN102739550A，授权。
 18.	多存储器流水路由体系结构，**吴裔**、农革，CN102739551A，授权。
+19.     
 
 #软件著作权
 1.	DSAIS-PQ外存后缀数组构建软件，**吴裔**、农革。
