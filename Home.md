@@ -1,6 +1,6 @@
 #论文
 
-***Y. Wu**, B. Lao, X. Ma and G. Nong, An Improved Algorithm for Building Suffix Array in External Memory, 10th IEEE PAAP, 2019.
+* **Y. Wu**, B. Lao, X. Ma and G. Nong, An Improved Algorithm for Building Suffix Array in External Memory, 10th IEEE PAAP, 2019.
 * 	L. B. Han, **Y. Wu**, G. Nong, W. H. Chan, Disk-based Suffix Array Construction within 1n work space. (to be submitted, [[code](https://github.com/chris-1987/IndexConstruction/tree/master/dsais1n)], this work achieves optimal peak disk use for SA construction, it takes at most 0.75n work space for constructing an SA encoded by 40-bit integers on disk) 
 * 	**Y. Wu**, G. Nong, W. H. Chan, B. Lao, Building and Checking Suffix Array by Induced Sorting Method, ACM Transactions on Information Systems, 2017. (under work, [[code](https://github.com/chris-1987/in-place-validation/tree/master/dsaism_plus_checker)][[paper](https://github.com/chris-1987/in-place-validation/blob/master/new-draft/draft.pdf)])
 * 	**Y. Wu**, G. Nong, W. H. Chan, L. B. Han, Checking Big Suffix and LCP Arrays using External Memory, IEEE Transactions on Computers, Volume 66, 2017. (published, [[code](https://github.com/chris-1987/validation/tree/master/code)][[paper](http://xueshu.baidu.com/s?wd=paperuri%3A%281229a4fd20c43dfe69815d6b67058603%29&filter=sc_long_sign&tn=SE_xueshusource_2kduw22v&sc_vurl=http%3A%2F%2Fieeexplore.ieee.org%2Fdocument%2F7922513%2F&ie=utf-8&sc_us=32044666639721547)])
