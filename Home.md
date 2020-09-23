@@ -1,7 +1,7 @@
 #论文
 * **Y. Wu**, J. X. Ruan, Y. J. Tie, A Practical Solution for Line Loss Management Based on Short-Term Forecasting of Power Supply and Consumption, under review.
-* **Y. Wu**, B. Lao, X. Ma and G. Nong, An Improved Algorithm for Building Suffix Array in External Memory, 10th IEEE PAAP, 2019.
 * L. B. Han, **Y. Wu**, G. Nong, Succinct Suffix Sorting in External Memory, Elsevier Journal of Information and Processing Management, 2020.
+* **Y. Wu**, B. Lao, X. Ma and G. Nong, An Improved Algorithm for Building Suffix Array in External Memory, 10th IEEE PAAP, 2019.
 * **Y. Wu**, G. Nong, W. H. Chan, B. Lao, Building and Checking Suffix Array by Induced Sorting Method, ACM Transactions on Information Systems, 2017. (under work, [[code](https://github.com/chris-1987/in-place-validation/tree/master/dsaism_plus_checker)][[paper](https://github.com/chris-1987/in-place-validation/blob/master/new-draft/draft.pdf)])
 * **Y. Wu**, G. Nong, W. H. Chan, L. B. Han, Checking Big Suffix and LCP Arrays using External Memory, IEEE Transactions on Computers, Volume 66, 2017. (published, [[code](https://github.com/chris-1987/validation/tree/master/code)][[paper](http://xueshu.baidu.com/s?wd=paperuri%3A%281229a4fd20c43dfe69815d6b67058603%29&filter=sc_long_sign&tn=SE_xueshusource_2kduw22v&sc_vurl=http%3A%2F%2Fieeexplore.ieee.org%2Fdocument%2F7922513%2F&ie=utf-8&sc_us=32044666639721547)])
 * **Y. Wu**, G. Nong and M. Hamdi, Scalable Pipelined IP Lookup with Prefix Tries, Elsevier  Journal of Computer Networks, Volume 120, 2017. (published, cover paper, [[code](https://github.com/chris-1987/lookup/tree/master/code)][[paper](http://xueshu.baidu.com/s?wd=paperuri%3A%28daf089793b5031d9bcf27ddaca835dce%29&filter=sc_long_sign&tn=SE_xueshusource_2kduw22v&sc_vurl=http%3A%2F%2Fwww.sciencedirect.com%2Fscience%2Farticle%2Fpii%2FS1389128617301160&ie=utf-8&sc_us=2293954806152411805)])
@@ -17,6 +17,9 @@
 
 
 #专利
+*一种基于供电企业大数据模型的错峰调度方法，**吴裔**、解梁军、郭乃网、沈泉江、宋岩、王彬彬、杨栋、陈开能，已提交。
+*一种基于供电企业大数据模型的用电预测方法，郭乃网、解梁军、宋岩、沈泉江、**吴裔**、王彬彬、杨栋、陈开能，已提交。
+* 一种电力数据驱动的行业景气指数构建方法及系统，**吴裔**、阮静娴、张蕾、填英杰，已提交。
 * 一种采用全文索引的网络入侵检测方法，**吴裔**、郭乃网、黄华炜、田英杰、任辰，已提交。
 * 一种基于区块链的电力信息产品的生产方法及系统，**吴裔**、郭乃网、田英杰，CN202010132158.X。
 * 一种关键信息系统的脸上检测方法及系统，**吴裔**、郭乃网、宋岩、沈泉江、庞天宇、解梁军、杨栋、陈开能，CN202010132196.5。
@@ -41,11 +44,11 @@
 
 #软著
 
-* 台区配网降损数据分析软件，**吴裔**，登记号4869474。
-* 面向台区的用电预测软件，**吴裔**，登记号4869467。
-* 电力大数据地图展示软件，**吴裔**，登记号4870568。
-* 面向行政区划的用电预测软件，**吴裔**，登记号4875411。
-* 工商业用电关联关系分析软件，**吴裔**，登记号4872569。
-* 用电高峰日负荷分析软件，**吴裔**，登记号4872555。
+* 台区配网降损数据分析软件，**吴裔**，登记号2019SR1448717。
+* 面向台区的用电预测软件，**吴裔**，登记号2019SR1448710。
+* 电力大数据地图展示软件，**吴裔**，登记号2019SR1449811。
+* 面向行政区划的用电预测软件，**吴裔**，登记号2019SR1454654。
+* 工商业用电关联关系分析软件，**吴裔**，登记号2019SR1451812。
+* 用电高峰日负荷分析软件，**吴裔**，登记号2019SR451798。
 * DSAIS-PQ外存后缀数组构建软件，**吴裔**、农革。
 * EMSADS外存后缀数组构建软件，关晓锋、**吴裔**、农革，登记号2015SR014167。
