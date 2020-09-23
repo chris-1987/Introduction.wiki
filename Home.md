@@ -1,6 +1,6 @@
 #论文
-* 田英杰，郭乃网，吴裔，面向配用电大数据的新型软件体系架构,信息技术与标准化，2020.
 * **Y. Wu**, J. X. Ruan, Y. J. Tie, A Practical Solution for Line Loss Management Based on Short-Term Forecasting of Power Supply and Consumption, under review.
+* 田英杰，郭乃网，**吴裔**，面向配用电大数据的新型软件体系架构,信息技术与标准化，2020.
 * L. B. Han, **Y. Wu**, G. Nong, Succinct Suffix Sorting in External Memory, Elsevier Journal of Information and Processing Management, 2020.
 * **Y. Wu**, B. Lao, X. Ma and G. Nong, An Improved Algorithm for Building Suffix Array in External Memory, 10th IEEE PAAP, 2019.
 * **Y. Wu**, G. Nong, W. H. Chan, B. Lao, Building and Checking Suffix Array by Induced Sorting Method, ACM Transactions on Information Systems, 2017. (under work, [[code](https://github.com/chris-1987/in-place-validation/tree/master/dsaism_plus_checker)][[paper](https://github.com/chris-1987/in-place-validation/blob/master/new-draft/draft.pdf)])
