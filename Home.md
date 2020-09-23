@@ -1,4 +1,5 @@
 #论文
+* 田英杰，郭乃网，吴裔，面向配用电大数据的新型软件体系架构,信息技术与标准化，2020.
 * **Y. Wu**, J. X. Ruan, Y. J. Tie, A Practical Solution for Line Loss Management Based on Short-Term Forecasting of Power Supply and Consumption, under review.
 * L. B. Han, **Y. Wu**, G. Nong, Succinct Suffix Sorting in External Memory, Elsevier Journal of Information and Processing Management, 2020.
 * **Y. Wu**, B. Lao, X. Ma and G. Nong, An Improved Algorithm for Building Suffix Array in External Memory, 10th IEEE PAAP, 2019.
