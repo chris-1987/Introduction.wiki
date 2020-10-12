@@ -1,7 +1,7 @@
 #论文
 * **Y. Wu**, J. X. Ruan, Y. J. Tie, A Practical Solution for Line Loss Management Based on Short-Term Forecasting of Power Supply and Consumption, under review.
 * 田英杰，郭乃网，**吴裔**，李凡，面向配用电大数据的新型软件体系架构,信息技术与标准化，2020.
-* L. B. Han, **Y. Wu**, G. Nong, Succinct Suffix Sorting in External Memory, Elsevier Journal of Information and Processing Management, 2020.
+* L. B. Han, **Y. Wu**, G. Nong, Succinct Suffix Sorting in External Memory, Elsevier Journal of Information and Processing Management, 2020. (published, [[paper](https://www.sciencedirect.com/science/article/pii/S0306457320308736?via%3Dihub)]
 * **Y. Wu**, B. Lao, X. Ma and G. Nong, An Improved Algorithm for Building Suffix Array in External Memory, 10th IEEE PAAP, 2019.
 * **Y. Wu**, G. Nong, W. H. Chan, B. Lao, Building and Checking Suffix Array by Induced Sorting Method, ACM Transactions on Information Systems, 2017. (under work, [[code](https://github.com/chris-1987/in-place-validation/tree/master/dsaism_plus_checker)][[paper](https://github.com/chris-1987/in-place-validation/blob/master/new-draft/draft.pdf)])
 * **Y. Wu**, G. Nong, W. H. Chan, L. B. Han, Checking Big Suffix and LCP Arrays using External Memory, IEEE Transactions on Computers, Volume 66, 2017. (published, [[code](https://github.com/chris-1987/validation/tree/master/code)][[paper](http://xueshu.baidu.com/s?wd=paperuri%3A%281229a4fd20c43dfe69815d6b67058603%29&filter=sc_long_sign&tn=SE_xueshusource_2kduw22v&sc_vurl=http%3A%2F%2Fieeexplore.ieee.org%2Fdocument%2F7922513%2F&ie=utf-8&sc_us=32044666639721547)])
