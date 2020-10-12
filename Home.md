@@ -10,9 +10,9 @@
 * W. J. Liu, G. Nong, W. H. Chan and **Y. Wu**, Induced Sorting Suffixes in External Memory with Better Design and Less Space, Proceedings of 22nd International Symposium on String Processing and Information Retrieval, 2015.
 * G. Nong, W. H. Chan, S. Q. Hu and **Y. Wu**, Induced Sorting Suffixes in External Memory, ACM Transactions on Information Systems, 2015.
 * S. Q. Hu, **Y. Wu** and G. Nong, A Load-Balanced Pipeline Architecture for IP Route Lookup, IEEE ComCompAp, 2013, Hong Kong.
-* **Y. Wu** and G. Nong, A Pipelined IP Lookup Architecture with Random Duplicate Allocation, 21th IEEE ICCCN 2012.
+* **Y. Wu** and G. Nong, A Pipelined IP Lookup Architecture with Random Duplicate Allocation, 21th IEEE ICCCN 2012. ([[paper](https://ieeexplore.ieee.org/search/searchresult.jsp?newsearch=true&queryText=A%20Scalable%20Pipeline%20Architecture%20for%20IPv4%2FIPv6%20Route%20Lookup)])
 * **Y. Wu** and G. Nong, A Scalable Pipeline Architecture for IPv4/IPv6 Route Lookup, 18th IEEE ICON, 2012.
-* **Y. Wu** and G. Nong, A Scalable Routing Architecture for Prefix Tries, 17th IEEE ICON 2011.
+* **Y. Wu** and G. Nong, A Scalable Routing Architecture for Prefix Tries, 17th IEEE ICON 2011. ([[paper](https://ieeexplore.ieee.org/abstract/document/6168486/)])
 * 田英杰，郭乃网，**吴裔**，李凡，面向配用电大数据的新型软件体系架构,信息技术与标准化，2020.
 
 
