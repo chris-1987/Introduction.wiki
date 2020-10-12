@@ -1,6 +1,5 @@
 #论文
 * **Y. Wu**, J. X. Ruan, Y. J. Tie, A Practical Solution for Line Loss Management Based on Short-Term Forecasting of Power Supply and Consumption, under review.
-* 田英杰，郭乃网，**吴裔**，李凡，面向配用电大数据的新型软件体系架构,信息技术与标准化，2020.
 * L. B. Han, **Y. Wu**, G. Nong, Succinct Suffix Sorting in External Memory, Elsevier Journal of Information and Processing Management, 2020. (published, [[paper](https://www.sciencedirect.com/science/article/pii/S0306457320308736?via%3Dihub)])
 * **Y. Wu**, B. Lao, X. Ma and G. Nong, An Improved Algorithm for Building Suffix Array in External Memory, 10th IEEE PAAP, 2019.
 * **Y. Wu**, G. Nong, W. H. Chan, B. Lao, Building and Checking Suffix Array by Induced Sorting Method, ACM Transactions on Information Systems, 2017. (under work, [[code](https://github.com/chris-1987/in-place-validation/tree/master/dsaism_plus_checker)][[paper](https://github.com/chris-1987/in-place-validation/blob/master/new-draft/draft.pdf)])
@@ -14,6 +13,7 @@
 * **Y. Wu** and G. Nong, A Pipelined IP Lookup Architecture with Random Duplicate Allocation, 21th IEEE ICCCN 2012.
 * **Y. Wu** and G. Nong, A Scalable Pipeline Architecture for IPv4/IPv6 Route Lookup, 18th IEEE ICON, 2012.
 * **Y. Wu** and G. Nong, A Scalable Routing Architecture for Prefix Tries, 17th IEEE ICON 2011.
+* 田英杰，郭乃网，**吴裔**，李凡，面向配用电大数据的新型软件体系架构,信息技术与标准化，2020.
 
 
 
