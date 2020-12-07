@@ -2,6 +2,7 @@
 * **Y. Wu**, J. X. Ruan, Y. J. Tie, A Practical Solution for Line Loss Management Based on Short-Term Forecasting of Power Supply and Consumption, under revision.
 * B. Lao, **Y. Wu**, G. Nong, Checking Big Suffix and LCP Arrays by Probabilistic Methods, IEEE Transactions on Computers. (major revision)
 * **Y. Wu**, Y. Song, Y. H. Shan, Intelligent Distributed Web Crawler Based on Attention Mechanism, EI, 2020. (Accepted)
+* N. W. Guo, **Y. Wu**, Y. H. Shan, A new database tamper-proof operation log system based on consensus mechanism, ACM EITCE, 2020. (Accepted)
 * L. B. Han, **Y. Wu**, G. Nong, Succinct Suffix Sorting in External Memory, Elsevier Journal of Information and Processing Management, 2020. (published, [[paper](https://www.sciencedirect.com/science/article/pii/S0306457320308736?via%3Dihub)])
 * **Y. Wu**, B. Lao, X. Ma and G. Nong, An Improved Algorithm for Building Suffix Array in External Memory, 10th IEEE PAAP, 2019. ([[paper](https://link.springer.com/chapter/10.1007/978-981-15-2767-8_29)])
 * **Y. Wu**, G. Nong, W. H. Chan, L. B. Han, Checking Big Suffix and LCP Arrays using External Memory, IEEE Transactions on Computers, Volume 66, 2017. (published, [[code](https://github.com/chris-1987/validation/tree/master/code)][[paper](http://xueshu.baidu.com/s?wd=paperuri%3A%281229a4fd20c43dfe69815d6b67058603%29&filter=sc_long_sign&tn=SE_xueshusource_2kduw22v&sc_vurl=http%3A%2F%2Fieeexplore.ieee.org%2Fdocument%2F7922513%2F&ie=utf-8&sc_us=32044666639721547)])
