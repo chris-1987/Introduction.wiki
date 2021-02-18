@@ -1,6 +1,6 @@
 #论文
 1. **Y. Wu**, J. X. Ruan, Y. J. Tie, A Practical Solution for Line Loss Management Based on Short-Term Forecasting of Power Supply and Consumption, under revision.
-1. B. Lao, **Y. Wu**, G. Nong, Checking Big Suffix and LCP Arrays by Probabilistic Methods, IEEE Transactions on Computers. (major revision)
+1. B. Lao, **Y. Wu**, G. Nong, Checking Big Suffix and LCP Arrays by Probabilistic Methods, IEEE Transactions on Computers. (minor revision)
 1. **Y. Wu**, Y. Song, Y. H. Shan, Intelligent Distributed Web Crawler Based on Attention Mechanism, ICRICAI, 2020.
 1. N. W. Guo, **Y. Wu**, Y. H. Shan, A new database tamper-proof operation log system based on consensus mechanism, ICRICAI, 2020. 
 1. L. B. Han, **Y. Wu**, G. Nong, Succinct Suffix Sorting in External Memory, Elsevier Journal of Information and Processing Management, 2020. (published, [[paper](https://www.sciencedirect.com/science/article/pii/S0306457320308736?via%3Dihub)])
@@ -16,8 +16,8 @@
 1. **Y. Wu** and G. Nong, A Scalable Pipeline Architecture for IPv4/IPv6 Route Lookup, 18th IEEE ICON, 2012. ([[paper](https://ieeexplore.ieee.org/search/searchresult.jsp?newsearch=true&queryText=A%20Scalable%20Pipeline%20Architecture%20for%20IPv4%2FIPv6%20Route%20Lookup)])
 1. **Y. Wu** and G. Nong, A Scalable Routing Architecture for Prefix Tries, 17th IEEE ICON 2011. ([[paper](https://ieeexplore.ieee.org/abstract/document/6168486/)])
 1. 田英杰，郭乃网，**吴裔**，李凡，面向配用电大数据的新型软件体系架构,信息技术与标准化，2020.
-1. 郭乃网，谭晟，谈子敬，曹满亮，**吴裔**，针对字典序依赖的分布式数据修复，计算机应用与软件，2020。
-1. **吴裔**，郭乃网、郭棋林、周向东，电力时间序列的分布式索引算法，哈尔滨理工大学学报，2020。
+1. 郭乃网，谭晟，谈子敬，曹满亮，**吴裔**，针对字典序依赖的分布式数据修复，计算机应用与软件，2021。
+1. **吴裔**，郭乃网、郭棋林、周向东，电力时间序列的分布式索引算法，哈尔滨理工大学学报，2021。
 
 
 #专利
