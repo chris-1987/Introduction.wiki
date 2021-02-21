@@ -1,6 +1,6 @@
 #论文
 1. **Y. Wu**, J. X. Ruan, Y. J. Tie, A Practical Solution for Line Loss Management Based on Short-Term Forecasting of Power Supply and Consumption, under revision.
-1. B. Lao, **Y. Wu**, G. Nong, Checking Big Suffix and LCP Arrays by Probabilistic Methods, IEEE Transactions on Computers. (minor revision)
+1. B. Lao, **Y. Wu**, G. Nong, Building and Checking Suffix Array Simultaneously by Induced Sorting Method, IEEE Transactions on Computers. (accepted)
 1. **Y. Wu**, Y. Song, Y. H. Shan, Intelligent Distributed Web Crawler Based on Attention Mechanism, ICRICAI, 2020.
 1. N. W. Guo, **Y. Wu**, Y. H. Shan, A new database tamper-proof operation log system based on consensus mechanism, ICRICAI, 2020. 
 1. L. B. Han, **Y. Wu**, G. Nong, Succinct Suffix Sorting in External Memory, Elsevier Journal of Information and Processing Management, 2020. (published, [[paper](https://www.sciencedirect.com/science/article/pii/S0306457320308736?via%3Dihub)])
